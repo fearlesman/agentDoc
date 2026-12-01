@@ -1,0 +1,39 @@
+{
+  "review_id": "r1",
+  "snapshot_version": 2,
+  "source_revision": "etag-2",
+  "payload": {
+    "actual": "changed",
+    "document_name": "demo.docx",
+    "document_type": "srs",
+    "findings": [
+      {
+        "actual": "no",
+        "evidence": [
+          {
+            "kind": "absence",
+            "location": {
+              "anchor": "sec-1/blk-1",
+              "section_id": "sec-1"
+            },
+            "not_found_condition": "none",
+            "query": "chapter",
+            "scope": "chapter 1"
+          }
+        ],
+        "expected": "yes",
+        "item_id": "i1",
+        "problem": "missing",
+        "question": "Has chapter?",
+        "reference": "REF-1",
+        "severity": "high",
+        "status": "failed",
+        "suggestion": "add it"
+      }
+    ],
+    "review_id": "r1",
+    "sha256": "abc",
+    "status": "completed"
+  },
+  "accepted_at": "2026-12-01T13:29:42.892390+00:00"
+}
